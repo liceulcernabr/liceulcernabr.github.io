@@ -1,7 +1,12 @@
 {
   "source": "https://www.edu.ro/comunicate",
-  "fetchedAt": "2026-12-06T15:35:48.396Z",
+  "fetchedAt": "2026-12-07T19:09:02.143Z",
   "items": [
+    {
+      "title": "Ministrul Valentin-Sorin Costreie @ Consiliul „Competitivitate” de la Bruxelles: „Europa nu trebuie doar să concentreze excelența, ci și să o multiplice”",
+      "url": "https://www.edu.ro/press_rel_89_26",
+      "date": "7 decembrie 2026"
+    },
     {
       "title": "Ministrul Educației și Cercetării, Valentin-Sorin Costreie, la Conferința „Choose Europe” de la München: „Europa poate fi locul în care cercetători talentați și dedicați vor să-și construiască viitorul”",
       "url": "https://www.edu.ro/press_rel_88_26",
@@ -26,11 +31,6 @@
       "title": "Informare privind rezultatele probei de evaluare a proiectelor manageriale din cadrul concursului național pentru ocuparea funcțiilor de director și director adjunct",
       "url": "https://www.edu.ro/press_rel_84_26",
       "date": "13 noiembrie 2026"
-    },
-    {
-      "title": "Concursurile pentru funcțiile didactice de lector universitar/șef de lucrări au fost deblocate",
-      "url": "https://www.edu.ro/press_rel_82_26",
-      "date": "12 noiembrie 2026"
     }
   ]
 }
