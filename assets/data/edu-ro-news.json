@@ -1,7 +1,12 @@
 {
   "source": "https://www.edu.ro/comunicate",
-  "fetchedAt": "2026-12-08T18:14:14.466Z",
+  "fetchedAt": "2026-12-09T20:48:05.998Z",
   "items": [
+    {
+      "title": "Sinteza rezultatelor înregistrate în sesiunea 2026 a concursului pentru ocuparea funcției de director sau director adjunct în unitățile de învățământ preuniversitar de stat",
+      "url": "https://www.edu.ro/press_rel_90_26_rezultate_concurs_directori",
+      "date": "9 decembrie 2026"
+    },
     {
       "title": "Ministrul Valentin-Sorin Costreie @ Consiliul „Competitivitate” de la Bruxelles: „Europa nu trebuie doar să concentreze excelența, ci și să o multiplice”",
       "url": "https://www.edu.ro/press_rel_89_26",
@@ -26,11 +31,6 @@
       "title": "Informare de presă",
       "url": "https://www.edu.ro/press_rel_85_26",
       "date": "16 noiembrie 2026"
-    },
-    {
-      "title": "Informare privind rezultatele probei de evaluare a proiectelor manageriale din cadrul concursului național pentru ocuparea funcțiilor de director și director adjunct",
-      "url": "https://www.edu.ro/press_rel_84_26",
-      "date": "13 noiembrie 2026"
     }
   ]
 }
