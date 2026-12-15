@@ -1,7 +1,12 @@
 {
   "source": "https://www.edu.ro/comunicate",
-  "fetchedAt": "2026-12-13T21:25:01.611Z",
+  "fetchedAt": "2026-12-15T01:29:44.271Z",
   "items": [
+    {
+      "title": "Gala de premiere a olimpicilor internaționali (15 decembrie, Palatul Național al Copiilor, București)",
+      "url": "https://www.edu.ro/press_rel_91_26_premiere_olimpici_internationali",
+      "date": "14 decembrie 2026"
+    },
     {
       "title": "Sinteza rezultatelor înregistrate în sesiunea 2026 a concursului pentru ocuparea funcției de director sau director adjunct în unitățile de învățământ preuniversitar de stat",
       "url": "https://www.edu.ro/press_rel_90_26_rezultate_concurs_directori",
@@ -26,11 +31,6 @@
       "title": "Participarea ministrului Educației și Cercetării, Valentin-Sorin Costreie, la reuniunea Consiliului Educație, Tineret, Cultură și Sport - secțiunea Educație (19 noiembrie 2026)",
       "url": "https://www.edu.ro/press_rel_86_26",
       "date": "23 noiembrie 2026"
-    },
-    {
-      "title": "Informare de presă",
-      "url": "https://www.edu.ro/press_rel_85_26",
-      "date": "16 noiembrie 2026"
     }
   ]
 }
