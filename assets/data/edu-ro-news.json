@@ -1,7 +1,12 @@
 {
   "source": "https://www.edu.ro/comunicate",
-  "fetchedAt": "2026-12-20T12:05:17.375Z",
+  "fetchedAt": "2026-12-21T15:03:49.895Z",
   "items": [
+    {
+      "title": "Educația primește cu peste un miliard mai mult decât în 2026, fără PNRR",
+      "url": "https://www.edu.ro/press_rel_92_26",
+      "date": "21 decembrie 2026"
+    },
     {
       "title": "Gala de premiere a olimpicilor internaționali (15 decembrie, Palatul Național al Copiilor, București)",
       "url": "https://www.edu.ro/press_rel_91_26_premiere_olimpici_internationali",
@@ -26,11 +31,6 @@
       "title": "Informare de presă",
       "url": "https://www.edu.ro/press_rel_87_26",
       "date": "24 noiembrie 2026"
-    },
-    {
-      "title": "Participarea ministrului Educației și Cercetării, Valentin-Sorin Costreie, la reuniunea Consiliului Educație, Tineret, Cultură și Sport - secțiunea Educație (19 noiembrie 2026)",
-      "url": "https://www.edu.ro/press_rel_86_26",
-      "date": "23 noiembrie 2026"
     }
   ]
 }
